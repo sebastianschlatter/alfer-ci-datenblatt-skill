@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 400 100" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(0.702433,0,0,0.702433,99.927228,17.873668)">
+        <g transform="matrix(64.135199,0,0,64.135199,352.002073,71.518152)">
+        </g>
+        <text x="25.875px" y="71.518px" style="font-family:'Lexend-ExtraBold', 'Lexend';font-weight:800;font-size:64.135px;fill:rgb(231,37,63);">clipst<tspan x="204.748px " y="71.518px ">e</tspan>ch®</text>
+    </g>
+    <path d="M45.032,34.726L34.033,56.621L25.51,56.593L25.51,68.606L43.048,68.606L54.039,46.661L67.07,46.665L78.017,68.606L94.557,68.606L94.524,56.615L87.006,56.646L76.013,34.726L45.032,34.726Z" style="fill:rgb(231,37,63);"/>
+</svg>
